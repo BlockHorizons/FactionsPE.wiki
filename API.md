@@ -30,6 +30,17 @@ Factions::create(string $id, string $name, string $description, array $members =
 **$id**: Should be at least one character up to 16 characters. Use ``Faction::createId()`` to generate random uid
 
 **$name**: Name __should__ pass ``Faction::validateName(string $name)`` check
+Example: 
+```php
+$errors = Faction::validateName($name);
+if (($c = count($errors)) > 0) {
+      foreach ($errors as $n => $error) {
+           # Notify
+      }
+      return true;
+}
+# Create faction...
+```
 
 **$description**: Pass some random string, there is no rules for this, yet!
 
