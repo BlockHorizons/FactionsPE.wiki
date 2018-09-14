@@ -21,6 +21,6 @@ You must extract the contents into ``plugins`` folder.
 There is no quick or automated way to update. You simply have to repeat steps you did when installing.
 
 #### First run
-Having necessary files put into ``plugins`` folder, you should now restart the server to enable this plugin. After You've ran this plugin for first time, it will generate data folder for config, member, faction and language files in ``plugins/FactionsPE`` folder. Default settings work fine, but if you feel like you can edit them with any text editor. You can reload the settings without restarting server using ``/faction reload`` command.
+Having necessary files put into ``plugins`` folder, you should now restart the server to enable this plugin. After You've ran this plugin for first time, it will generate data folder for config, member, faction and language files in ``plugin_data/FactionsPE`` folder. Default settings work fine, but if you feel like you can edit them with any text editor. You can reload the settings without restarting server using ``/faction reload`` command.
 
 If you encounter any issue please submit it to our issue tracker [here](https://github.com/BlockHorizons/FactionsPE/issues), on Github. Your feedback will be appreciated.
